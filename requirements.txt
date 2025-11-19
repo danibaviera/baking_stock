@@ -1,0 +1,27 @@
+# Dependências Python para o Sistema de Monitoramento de Estoque
+
+# Banco de dados
+pyodbc>=4.0.39
+
+# Email
+# Built-in: smtplib, email
+
+# HTTP Requests (para Slack e WhatsApp API)
+requests>=2.31.0
+
+# Utilidades
+python-dateutil>=2.8.2
+
+# Opcional: para agendamento de tarefas
+schedule>=1.2.0
+
+# Opcional: para interface web
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Opcional: para dashboard avançado
+plotly>=5.18.0
+pandas>=2.1.4
+
+# Opcional: para criptografia de senhas
+bcrypt>=4.1.2

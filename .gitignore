@@ -1,0 +1,204 @@
+# ========================================
+# .gitignore - Sistema de Estoque
+# Protege dados sensíveis e arquivos temporários
+# ========================================
+
+# ========================================
+# ARQUIVOS DE CONFIGURAÇÃO COM SENHAS
+# ========================================
+config.json
+config.*.json
+.env
+.env.local
+.env.*.local
+
+# Backup de configurações
+config.backup
+*.config.bak
+
+# ========================================
+# CREDENCIAIS E CHAVES
+# ========================================
+credentials.json
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Certificados
+*.crt
+*.cer
+
+# ========================================
+# LOGS E ARQUIVOS TEMPORÁRIOS
+# ========================================
+*.log
+*.log.*
+log_*.txt
+estoque_monitor.log*
+
+# Logs de instalação SQL
+log_0*.txt
+
+# ========================================
+# BACKUP E DADOS
+# ========================================
+# Backups do banco de dados
+*.bak
+*.backup
+*.dump
+*.sql.gz
+
+# Diretório de backups
+Backup/
+backups/
+
+# Exports de dados
+*.csv
+*.xlsx
+*.xls
+exports/
+
+# ========================================
+# PYTHON
+# ========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ========================================
+# IDEs e EDITORES
+# ========================================
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ========================================
+# SISTEMA OPERACIONAL
+# ========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# ========================================
+# SQL SERVER
+# ========================================
+# Arquivos de dados SQL Server (se locais)
+*.mdf
+*.ldf
+*.ndf
+
+# ========================================
+# ARQUIVOS TEMPORÁRIOS
+# ========================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Cache
+.cache/
+cache/
+
+# ========================================
+# DADOS SENSÍVEIS DO PROJETO
+# ========================================
+# Configurações de produção
+config.production.json
+.production.env
+
+# Tokens e webhooks
+webhooks.txt
+tokens.txt
+api_keys.txt
+
+# Dados de teste com informações reais
+test_data_real.sql
+production_data.sql
+
+# Scripts customizados com credenciais
+custom_config.py
+local_settings.py
+
+# ========================================
+# OUTROS
+# ========================================
+# Arquivos grandes
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# Documentos temporários
+~$*.doc*
+~$*.xls*
+.~lock.*
+
+# Node modules (caso adicione frontend)
+node_modules/
+package-lock.json
